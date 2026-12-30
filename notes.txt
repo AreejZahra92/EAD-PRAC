@@ -1,2 +1,3 @@
 My first EAD file
 I am learning Git
+This line was added on GitHub by another teammate.
