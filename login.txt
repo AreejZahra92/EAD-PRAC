@@ -1,1 +1,1 @@
-This is login page.
+login page of EAD course
